@@ -1,0 +1,29 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+    {% for post in object_list %}
+
+        <div class="post-entry">
+
+            <h2>
+               <header>
+    <h1>
+        <a href="/">Django Blog</a>
+    </h1>
+
+    <a href="{% url 'post_new' %}">+ New Blog Post</a>
+
+</header>
+            </h2>
+
+            <p>
+                {{ post.body }}
+            </p>
+
+        </div>
+
+    {% endfor %}
+
+{% endblock content %}
